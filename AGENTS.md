@@ -45,6 +45,8 @@ Full picture: [`docs/architecture.md`](docs/architecture.md).
 - **Web:** TypeScript / Next.js (installable PWA). **Design:** the Broomva Design System —
   cool-blue, calm, glass-earned; plain voice, sentence case.
 
+The app scaffold (Next.js/bun/Biome/Better Auth) lands under `app/` (or `apps/web/`) as it's built.
+
 ## Development principles
 
 Four disciplines, each backed by a concrete behavior (not a slogan):
